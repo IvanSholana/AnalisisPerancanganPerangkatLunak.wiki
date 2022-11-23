@@ -26,7 +26,12 @@ Sebuah perencanaan dan pemetaan kebutuhan informasi di dalam sebuah organisasi d
 Arsitektur informasi atau pelayanan informasi yang dikelolah secara terpusat dengan `mainframe` sebagai pusatnya. `Mainframe` merupakan komputer berukuran besar untuk menunjang keperluan penyimpanan dan pengolahan data berukuran besar dengan ribuan terminal dan melibatkan jutaan transaksi. 
 
 2. `Arsitektur Desentralisasi`
+Merupakan kebalikan dari arsitektur tersentralisasi, pada arsitektur ini pemrosesan data dilakukan oleh sejumlah komputer yang tersebar pada berbagai lokasi dan dihubungkan oleh sarana telekomunikasi sehingga tiap-tiap komputer dapat melakukan interaksi satu sama lain.
 
 ![image](https://user-images.githubusercontent.com/94579033/203442804-f09f98a2-ab44-4bf9-af1f-4756be56de07.png)
 
 3. `Arsitektur Client Server` 
+Pada `arsitektur client server` penyimpanan database dilakukan oleh server sedangkan untuk melakukan pengolahan database di dalam server dilakukan oleh _client_. Server sendiri merupakan sistem yang melakukan penyimpanan dan menyediakan data ketika diminta oleh _client_, sedangan _client_ merupakan sistem yang melakukan pengolahan data dengan cara meminta data dan layanan ke _server_.
+
+![image](https://user-images.githubusercontent.com/94579033/203447417-cdee3b73-e331-46b8-897e-c27c8d63b5bb.png)
+
