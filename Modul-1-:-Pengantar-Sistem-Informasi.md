@@ -35,3 +35,17 @@ Pada `arsitektur client server` penyimpanan database dilakukan oleh server sedan
 
 ![image](https://user-images.githubusercontent.com/94579033/203447417-cdee3b73-e331-46b8-897e-c27c8d63b5bb.png)
 
+# Hirarki Sistem Informasi
+1. Transaction Processing System, merupakan sistem informasi yang bekerja sebagai pintu utama atau tahap awal dalam melakukan pengumpulan dan pengelolahan data dalam suatu organisasi. Transaction Processing System bekerja dengan berinteraksi langsung dengan sumber data seperti konsumen secara teratur dan kontinue untuk mengumpulkan dan menyiapkan keperluan sistem informasi yang lain. Pada transaction processing system, jumlah data yang diproses sangat besar sehingga sistem informasi ini memerlukan penyimpanan yang besar pula, selain besar data pada proses ini juga teratur karena data-data pada proses ini memiliki standard dan format yang telah ditentukan. Kemudian selain memiliki jumlah data yang besar, level kerincian data yang dikumpulkan pada proses ini juga tinggi.
+2. Management Information System, merupakan sistem informasi yang bekerja untuk membantu dalam pengambilan sebuah keputusan demi menyelesaikan masalah yang tersruktur, kebutuhan analisis, dan visualisasi. Pada management information system, informasi yang disimpan bersifat benar dan dapat diakses oleh semua user yang berhak ketika informasi tersebut dibutuhkan. Pengaksesan informasi secara bersama-sama ini dilakukan dengan cara berbagi database.
+3. Excecutive Support System, merupakan sistem informasi yang digunakan untuk memberikan akses informasi kepada senior executive untuk membantu dalam pengambilan keputusan berdasarkan informasi yang disediakan baik itu informasi internal maupun eksternal yang relevan dengan tujuan perusahaan.
+
+![image](https://user-images.githubusercontent.com/94579033/203456788-9e0f7ab1-d8f7-41a4-906a-1807ced16f1d.png)
+
+# Konsep Pengembangan Sistem
+Dalam melakukan pengembangan sebuah sistem, maka ada beberapa konsep dan tahapan yang dilalui.
+1. Sistem analis melakukan analisis kepada kebutuhan _client_ dengan menggunakan pendekatan _what_. Dalam hal ini ditentukan domain dari aplikasi, layanan yang harus ada di dalam sistem, dan batasan-batasan dari sistem.
+2. Desainer meembangun desain sesuai dengan kebutuhan _client_ yang telah disiapkan oleh sistem analis. Dalam hal ini, desain yang dibuat dalam bentuk UML, Class Diagram, dll.
+3. Programmer melakukan develope sistem berdasarkan desain diagram kebutuhan _client_ yang telah dibuat oleh desasiner.
+4. Setelah develope dari sistem selesai, maka dilakukan testing yang terdiri dari **testing sistem** dan **testing kebutuhan**. Hal ini dilakukan guna mengetahui apakah sistem yang telah dibuat telah sesuai dengn kebutuhan _client_.
+ 
