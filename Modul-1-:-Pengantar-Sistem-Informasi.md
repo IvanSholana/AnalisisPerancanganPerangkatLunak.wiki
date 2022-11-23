@@ -32,7 +32,7 @@ Merupakan kebalikan dari arsitektur tersentralisasi, pada arsitektur ini pemrose
 3. `Arsitektur Client Server` 
 Pada `arsitektur client server` penyimpanan database dilakukan oleh server sedangkan untuk melakukan pengolahan database di dalam server dilakukan oleh _client_. Server sendiri merupakan sistem yang melakukan penyimpanan dan menyediakan data ketika diminta oleh _client_, sedangan _client_ merupakan sistem yang melakukan pengolahan data dengan cara meminta data dan layanan ke _server_.
 
-![image](https://user-images.githubusercontent.com/94579033/203447417-cdee3b73-e331-46b8-897e-c27c8d63b5bb.png)
+   ![image](https://user-images.githubusercontent.com/94579033/203447417-cdee3b73-e331-46b8-897e-c27c8d63b5bb.png)
 
 # Hirarki Sistem Informasi
 1. Transaction Processing System, merupakan sistem informasi yang bekerja sebagai pintu utama atau tahap awal dalam melakukan pengumpulan dan pengelolahan data dalam suatu organisasi. Transaction Processing System bekerja dengan berinteraksi langsung dengan sumber data seperti konsumen secara teratur dan kontinue untuk mengumpulkan dan menyiapkan keperluan sistem informasi yang lain. Pada transaction processing system, jumlah data yang diproses sangat besar sehingga sistem informasi ini memerlukan penyimpanan yang besar pula, selain besar data pada proses ini juga teratur karena data-data pada proses ini memiliki standard dan format yang telah ditentukan. Kemudian selain memiliki jumlah data yang besar, level kerincian data yang dikumpulkan pada proses ini juga tinggi.
